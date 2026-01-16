@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Zombie Survival FPS</title>
+<style>
+  body { margin: 0; overflow: hidden; background: black; }
+  #ui {
+    position: fixed;
+    top: 10px;
+    left: 10px;
+    color: white;
+    font-family: Arial;
+    z-index: 10;
+  }
+  #health, #gas {
+    width: 200px;
+    height: 20px;
+    background: red;
+    margin-bottom: 5px;
+  }
+  #gas { background: green; }
+</style>
+</head>
+<body>
+
+<div id="ui">
+  Health
+  <div id="health"></div>
+  Gas
+  <div id="gas"></div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/three@0.158.0/build/three.min.js"></script>
+
+<script>
+let scene = new THREE.Scene();
+let camera = new THREE.PerspectiveCamera(75, innerWidth/innerHeight, 0.1, 1000);
+let renderer = new THREE.WebGLRenderer();
+renderer.setSize(inn
